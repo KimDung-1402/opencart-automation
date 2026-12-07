@@ -1,0 +1,9 @@
+﻿/opencart_src/
+/reports/*
+!/reports/.gitkeep
+__pycache__/
+.pytest_cache/
+vendor/
+.env
+
+docker/*.zip
