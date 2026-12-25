@@ -1,0 +1,5 @@
+tc_id,keyword,expect_found,expected_text
+TC-07,iPhone,true,iPhone
+TC-08,macbook,true,MacBook
+TC-09,xyznonexistent999,false,Không tìm thấy sản phẩm nào phù hợp với tiêu chí tìm kiếm.
+TC-09_special,@@@###,false,Không tìm thấy sản phẩm nào phù hợp với tiêu chí tìm kiếm.

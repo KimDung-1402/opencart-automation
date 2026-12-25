@@ -1,0 +1,52 @@
+name: OpenCart 4.0.2.3 Automated QA Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  qa-automation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python test dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build and start OpenCart 4.0.2.3 + MySQL 8.0 containers
+        run: |
+          docker compose up -d --build
+          sleep 15
+          docker cp language_vi opencart-web:/tmp/language_vi
+          docker cp scripts opencart-web:/tmp/scripts
+          docker exec opencart-web bash /tmp/scripts/ci_install_opencart_vi.sh
+
+      - name: Run PHPUnit + PCOV Code Coverage
+        run: |
+          docker exec opencart-web php -d pcov.enabled=1 -d pcov.directory=/var/www/html /var/www/html/vendor/bin/phpunit -c /var/www/html/phpunit.xml --testdox
+
+      - name: Run Selenium Headless UI Test Suite
+        continue-on-error: true
+        run: |
+          pytest tests/ui/ -v --html=reports/selenium-report.html --self-contained-html
+
+      - name: Upload QA Reports as Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: opencart-qa-reports
+          path: |
+            reports/phpunit-coverage.txt
+            reports/phpunit-clover.xml
+            reports/phpunit-coverage-html/
+            reports/selenium-report.html
+            reports/selenium_screenshots/

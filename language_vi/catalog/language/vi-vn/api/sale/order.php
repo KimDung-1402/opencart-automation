@@ -1,9 +1,9 @@
 <?php
 // Text
-$_['text_success']           = 'Success: You have modified orders!';
+$_['text_success']           = 'Thành công: Bạn đã cập nhật đơn hàng!';
 
 // Error
-$_['error_order']            = 'Warning: Order could not be found!';
+$_['error_order']            = 'Cảnh báo: Đơn hàng không tồn tại!';
 $_['error_customer']         = 'Warning: Customer details required!';
 $_['error_payment_address']  = 'Warning: Payment address required!';
 $_['error_payment_method']   = 'Warning: Payment method required!';

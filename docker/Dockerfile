@@ -1,4 +1,4 @@
-﻿FROM php:8.2-apache
+FROM php:8.2-apache
 
 RUN apt-get update && apt-get install -y \
     libfreetype6-dev libjpeg62-turbo-dev libpng-dev libwebp-dev \
@@ -15,8 +15,14 @@ RUN echo "pcov.enabled=1" >> /usr/local/etc/php/conf.d/docker-php-ext-pcov.ini \
 
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
-COPY opencart-4.0.2.3.zip /tmp/opencart.zip
-RUN unzip -q /tmp/opencart.zip -d /tmp/oc \
+# R-09 CI/CD resilience: use local zip if present, otherwise auto-download OpenCart 4.0.2.3 release
+COPY . /tmp/docker_ctx/
+RUN if [ -f /tmp/docker_ctx/opencart-4.0.2.3.zip ]; then \
+        cp /tmp/docker_ctx/opencart-4.0.2.3.zip /tmp/opencart.zip; \
+    else \
+        curl -fsSL -L "https://github.com/opencart/opencart/releases/download/4.0.2.3/opencart-4.0.2.3.zip" -o /tmp/opencart.zip; \
+    fi \
+    && unzip -q /tmp/opencart.zip -d /tmp/oc \
     && UPLOAD_DIR=$(find /tmp/oc -maxdepth 2 -type d -name "upload" | head -n 1) \
     && cp -r "$UPLOAD_DIR"/* /var/www/html/ \
     && cp /var/www/html/config-dist.php /var/www/html/config.php \

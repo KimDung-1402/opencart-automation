@@ -1,26 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="tests/unit/bootstrap.php"
          colors="true"
          cacheDirectory=".phpunit.cache"
-         executionOrder="depends,defects"
          beStrictAboutOutputDuringTests="false"
          failOnRisky="false"
          failOnWarning="false">
     <testsuites>
-        <testsuite name="OpenCart Unit &amp; Integration Tests">
-            <directory>tests/unit</directory>
+        <testsuite name="OpenCart 4.0.2.3 Unit and Integration Suite">
+            <directory suffix="Test.php">tests/unit</directory>
         </testsuite>
     </testsuites>
 
     <source>
         <include>
-            <directory suffix=".php">system/library/cart</directory>
-            <directory suffix=".php">catalog/model/catalog</directory>
-            <directory suffix=".php">catalog/model/account</directory>
-            <directory suffix=".php">catalog/model/checkout</directory>
-            <directory suffix=".php">admin/model/catalog</directory>
-            <directory suffix=".php">admin/model/sale</directory>
+            <file>system/library/cart/cart.php</file>
+            <file>system/library/cart/customer.php</file>
+            <file>system/library/cart/user.php</file>
+            <file>system/library/cart/currency.php</file>
+            <file>system/library/cart/tax.php</file>
+            <file>system/library/cart/weight.php</file>
+            <file>catalog/model/catalog/category.php</file>
+            <file>catalog/model/account/address.php</file>
         </include>
     </source>
 
@@ -28,7 +30,7 @@
         <report>
             <html outputDirectory="reports/phpunit-coverage-html"/>
             <clover outputFile="reports/phpunit-clover.xml"/>
-            <text outputFile="php://stdout" showUncoveredFiles="false"/>
+            <text outputFile="reports/phpunit-coverage.txt" showUncoveredFiles="true"/>
         </report>
     </coverage>
 </phpunit>

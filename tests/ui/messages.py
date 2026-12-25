@@ -1,0 +1,43 @@
+# -*- coding: utf-8 -*-
+# Verbatim Vietnamese UI messages synchronized with Part B (Table B.1) of Nhat_Ky_Thay_Doi_Va_Luu_Vet.docx
+
+MSG_01_CATEGORY_NOT_FOUND = "Trang bạn yêu cầu không được tìm thấy!"
+MSG_02_CATEGORY_EMPTY = "Không có sản phẩm nào trong danh mục này."
+MSG_03_IN_STOCK = "Còn hàng"
+MSG_04_PRODUCT_NOT_FOUND = "Trang bạn yêu cầu không được tìm thấy!"
+MSG_05_SEARCH_TITLE = "Tìm kiếm sản phẩm"
+MSG_06_SEARCH_NO_RESULT = "Không tìm thấy sản phẩm nào phù hợp với tiêu chí tìm kiếm."
+
+MSG_07_CART_ADDED_PREFIX = "Thành công: Bạn đã thêm"
+MSG_07_CART_ADDED_SUFFIX = "vào giỏ hàng!"
+MSG_08_CART_UPDATED = "Thành công: Bạn đã cập nhật giỏ hàng!"
+MSG_09_CART_REMOVED = "Thành công: Bạn đã xóa sản phẩm khỏi giỏ hàng!"
+MSG_10_CART_EMPTY = "Giỏ hàng của bạn đang trống!"
+MSG_11_CART_OUT_OF_STOCK = "không đủ số lượng yêu cầu hoặc đã hết hàng!"
+MSG_13_OPTION_REQUIRED = "Vui lòng nhập"
+
+MSG_14_CHECKOUT_TITLE = "Thanh toán đơn hàng"
+MSG_15_GUEST_SAVED = "Thành công: Thông tin khách đặt hàng đã được lưu!"
+MSG_17_ADDRESS_LEN = "Địa chỉ phải có độ dài từ 3 đến 128 ký tự!"
+MSG_18_CITY_LEN = "Thành phố phải có độ dài từ 2 đến 128 ký tự!"
+MSG_19_ZONE_REQUIRED = "Vui lòng chọn tỉnh / thành phố!"
+MSG_20_SHIPPING_SAVED = "Thành công: Bạn đã chọn phương thức vận chuyển!"
+MSG_22_PAYMENT_SAVED = "Thành công: Bạn đã chọn phương thức thanh toán!"
+MSG_24_ORDER_PLACED = "Đơn hàng của bạn đã được đặt thành công!"
+
+MSG_25_ACCOUNT_CREATED = "Tài khoản của bạn đã được tạo thành công!"
+MSG_26_EMAIL_EXISTS = "Cảnh báo: Địa chỉ email này đã được đăng ký!"
+MSG_27_EMAIL_INVALID = "Địa chỉ email không hợp lệ!"
+MSG_28_PASSWORD_LEN = "Mật khẩu phải có độ dài từ 4 đến 20 ký tự!"
+MSG_29_AGREE_REQUIRED = "Cảnh báo: Bạn phải đồng ý với Chính sách bảo mật!"
+MSG_30_LOGIN_FAILED = "Cảnh báo: Địa chỉ email hoặc mật khẩu không chính xác."
+MSG_31_LOGIN_LOCKED = "đã vượt quá số lần đăng nhập sai cho phép"
+MSG_32_MY_ACCOUNT = "Tài khoản của tôi"
+
+MSG_33_ADMIN_LOGIN_FAILED = "Tên đăng nhập hoặc mật khẩu không chính xác."
+MSG_33_ADMIN_DASHBOARD = "Bảng điều khiển"
+MSG_34_ADMIN_PRODUCT_SUCCESS = "Thành công: Bạn đã cập nhật danh sách sản phẩm!"
+MSG_35_ADMIN_FORM_WARNING = "Vui lòng kiểm tra kỹ biểu mẫu"
+MSG_35_ADMIN_NAME_LEN = "Tên sản phẩm phải lớn hơn 1 và nhỏ hơn 255 ký tự!"
+MSG_35_ADMIN_MODEL_LEN = "Mã sản phẩm phải lớn hơn 1 và nhỏ hơn 64 ký tự!"
+MSG_36_ADMIN_ORDER_SUCCESS = "Thành công: Bạn đã cập nhật đơn hàng!"

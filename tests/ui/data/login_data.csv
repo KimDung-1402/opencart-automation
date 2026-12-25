@@ -1,0 +1,5 @@
+tc_id,email,password,expect_success,expected_text
+TC-42,khachhang1@test.vn,Test@1234,true,Tài khoản của tôi
+TC-43_wrong_pw,khachhang1@test.vn,SaiMatKhau999,false,Cảnh báo: Địa chỉ email hoặc mật khẩu không chính xác.
+TC-43_unknown_email,khongtontai@test.vn,Test@1234,false,Cảnh báo: Địa chỉ email hoặc mật khẩu không chính xác.
+TC-43_empty,,,false,Cảnh báo: Địa chỉ email hoặc mật khẩu không chính xác.
