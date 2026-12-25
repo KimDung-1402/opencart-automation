@@ -10,4 +10,5 @@ docker/*.zip
 
 /backups/
 .phpunit.cache/
+.scannerwork/
 
