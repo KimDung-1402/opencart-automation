@@ -1,0 +1,44 @@
+env:
+  contexts:
+    - name: "OpenCart_Local_Active"
+      urls:
+        - "http://localhost:8080"
+      includePaths:
+        - "http://localhost:8080.*"
+      excludePaths:
+        - "http://localhost:8080/admin/index.php\\?route=common/logout.*"
+        - "http://localhost:8080/index.php\\?route=account/logout.*"
+  parameters:
+    failOnError: false
+    failOnWarning: false
+    progressToStdout: true
+
+jobs:
+  - type: spider
+    parameters:
+      context: "OpenCart_Local_Active"
+      url: "http://localhost:8080/index.php?route=common/home&language=vi-vn"
+      maxDuration: 1
+      maxDepth: 2
+      maxChildren: 15
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 1
+  - type: activeScan
+    parameters:
+      context: "OpenCart_Local_Active"
+      maxRuleDurationInMins: 1
+      maxScanDurationInMins: 3
+      threadPerHost: 4
+  - type: report
+    parameters:
+      template: "traditional-html"
+      reportDir: "D:\\opencart-automation\\reports\\zap"
+      reportFile: "zap_active.html"
+      reportTitle: "OWASP ZAP 2.17.0 Active Scan - OpenCart 4.0.2.3 (localhost:8080)"
+  - type: report
+    parameters:
+      template: "traditional-json"
+      reportDir: "D:\\opencart-automation\\reports\\zap"
+      reportFile: "zap_active.json"
+      reportTitle: "OWASP ZAP 2.17.0 Active Scan - OpenCart 4.0.2.3"
