@@ -1,4 +1,4 @@
-﻿services:
+services:
   opencart:
     build:
       context: ./docker
@@ -11,6 +11,9 @@
         condition: service_healthy
     volumes:
       - opencart_data:/var/www/html
+      - ./tests/unit:/var/www/html/tests/unit
+      - ./phpunit.xml:/var/www/html/phpunit.xml
+      - ./reports:/var/www/html/reports
     networks:
       - opencart-net
 

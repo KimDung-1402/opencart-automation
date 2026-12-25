@@ -1,0 +1,133 @@
+<?php
+// Heading
+$_['heading_title'] = 'Quản lý sản phẩm';
+
+// Text
+$_['text_success'] = 'Thành công: Bạn đã cập nhật danh sách sản phẩm!';
+$_['text_variant']            = 'Please note because this is a variant product you must override the <a href="%s" target="_blank" class="alert-link">master product</a> data. Otherwise the data will get replaced with the <a href="%s" target="_blank" class="alert-link">master product</a> data when saved.';
+$_['text_list'] = 'Danh sách sản phẩm';
+$_['text_add'] = 'Thêm sản phẩm';
+$_['text_edit'] = 'Chỉnh sửa sản phẩm';
+$_['text_variant_add']        = 'Add Variant';
+$_['text_model'] = 'Mã sản phẩm';
+$_['text_price'] = 'Giá bán';
+$_['text_stock'] = 'Tồn kho';
+$_['text_specification'] = 'Thông số kỹ thuật';
+$_['text_filter'] = 'Lọc sản phẩm';
+$_['text_default'] = 'Mặc định';
+$_['text_keyword']            = 'Do not use spaces, instead replace spaces with - and make sure the SEO URL is globally unique.';
+$_['text_option_add']         = 'Add Option';
+$_['text_option_value']       = 'Option Value';
+$_['text_select']             = 'Select';
+$_['text_radio']              = 'Radio';
+$_['text_checkbox']           = 'Checkbox';
+$_['text_input']              = 'Input';
+$_['text_text']               = 'Text';
+$_['text_textarea']           = 'Textarea';
+$_['text_file']               = 'File';
+$_['text_date']               = 'Date';
+$_['text_datetime']           = 'Date &amp; Time';
+$_['text_time']               = 'Time';
+$_['text_image']              = 'Image';
+$_['text_image_additional']   = 'Additional Images';
+$_['text_reward']             = 'Buy Points';
+$_['text_points']             = 'Reward Points';
+$_['text_report']             = 'Reports';
+
+// Column
+$_['column_name'] = 'Tên sản phẩm';
+$_['column_model'] = 'Mã sản phẩm';
+$_['column_image'] = 'Hình ảnh';
+$_['column_price'] = 'Giá bán';
+$_['column_quantity'] = 'Số lượng';
+$_['column_status'] = 'Trạng thái';
+$_['column_ip']               = 'IP';
+$_['column_store']            = 'Store';
+$_['column_country']          = 'Country';
+$_['column_date_added']       = 'Date Added';
+$_['column_action'] = 'Thao tác';
+
+// Entry
+$_['entry_name'] = 'Tên sản phẩm';
+$_['entry_description'] = 'Mô tả';
+$_['entry_meta_title'] = 'Tiêu đề Meta';
+$_['entry_meta_keyword'] = 'Từ khóa Meta';
+$_['entry_meta_description'] = 'Mô tả Meta';
+$_['entry_store'] = 'Cửa hàng';
+$_['entry_keyword'] = 'Đường dẫn SEO';
+$_['entry_model'] = 'Mã sản phẩm';
+$_['entry_sku']               = 'SKU';
+$_['entry_upc']               = 'UPC';
+$_['entry_ean']               = 'EAN';
+$_['entry_jan']               = 'JAN';
+$_['entry_isbn']              = 'ISBN';
+$_['entry_mpn']               = 'MPN';
+$_['entry_location']          = 'Location';
+$_['entry_shipping']          = 'Requires Shipping';
+$_['entry_manufacturer'] = 'Thương hiệu';
+$_['entry_date_available']    = 'Date Available';
+$_['entry_quantity'] = 'Số lượng tồn kho';
+$_['entry_minimum'] = 'Số lượng tối thiểu';
+$_['entry_stock_status'] = 'Trạng thái khi hết hàng';
+$_['entry_price'] = 'Giá bán';
+$_['entry_trial_price']       = 'Trial Price';
+$_['entry_tax_class']         = 'Tax Class';
+$_['entry_points']            = 'Points';
+$_['entry_subtract']          = 'Subtract Stock';
+$_['entry_weight_class']      = 'Weight Class';
+$_['entry_weight']            = 'Weight';
+$_['entry_dimension']         = 'Dimensions (L x W x H)';
+$_['entry_length_class']      = 'Length Class';
+$_['entry_length']            = 'Length';
+$_['entry_width']             = 'Width';
+$_['entry_height']            = 'Height';
+$_['entry_option']            = 'Option';
+$_['entry_option_value']      = 'Option Value';
+$_['entry_customer_group']    = 'Customer Group';
+$_['entry_date_start']        = 'Date Start';
+$_['entry_date_end']          = 'Date End';
+$_['entry_priority']          = 'Priority';
+$_['entry_attribute']         = 'Attribute';
+$_['entry_attribute_group']   = 'Attribute Group';
+$_['entry_image']             = 'Image';
+$_['entry_text']              = 'Text';
+$_['entry_required']          = 'Required';
+$_['entry_status'] = 'Trạng thái';
+$_['entry_sort_order']        = 'Sort Order';
+$_['entry_category'] = 'Danh mục';
+$_['entry_filter']            = 'Filters';
+$_['entry_download']          = 'Downloads';
+$_['entry_related']           = 'Related Products';
+$_['entry_tag']               = 'Product Tags';
+$_['entry_reward']            = 'Reward Points';
+$_['entry_layout']            = 'Layout Override';
+$_['entry_subscription']      = 'Subscription Plan';
+
+// Help
+$_['help_tag']                = 'Comma separated';
+$_['help_sku']                = 'Stock Keeping Unit';
+$_['help_upc']                = 'Universal Product Code';
+$_['help_ean']                = 'European Article Number';
+$_['help_jan']                = 'Japanese Article Number';
+$_['help_isbn']               = 'International Standard Book Number';
+$_['help_mpn']                = 'Manufacturer Part Number';
+$_['help_minimum']            = 'Force a minimum ordered amount';
+$_['help_stock_status']       = 'Status shown when a product is out of stock';
+$_['help_manufacturer']       = '(Autocomplete)';
+$_['help_category']           = '(Autocomplete)';
+$_['help_filter']             = '(Autocomplete)';
+$_['help_download']           = '(Autocomplete)';
+$_['help_related']            = '(Autocomplete)';
+$_['help_option']             = '(Autocomplete)';
+$_['help_points']             = 'Number of points needed to buy this item. If you don\'t want this product to be purchased with points leave as 0.';
+
+// Error
+$_['error_warning'] = 'Cảnh báo: Vui lòng kiểm tra kỹ biểu mẫu để sửa các lỗi nhập liệu!';
+$_['error_permission'] = 'Cảnh báo: Bạn không có quyền chỉnh sửa sản phẩm!';
+$_['error_name'] = 'Tên sản phẩm phải lớn hơn 1 và nhỏ hơn 255 ký tự!';
+$_['error_meta_title'] = 'Tiêu đề Meta phải lớn hơn 1 và nhỏ hơn 255 ký tự!';
+$_['error_model'] = 'Mã sản phẩm phải lớn hơn 1 và nhỏ hơn 64 ký tự!';
+$_['error_keyword'] = 'Đường dẫn SEO phải có độ dài từ 1 đến 64 ký tự!';
+$_['error_keyword_exists'] = 'Đường dẫn SEO đã tồn tại, phải là duy nhất!';
+$_['error_keyword_character'] = 'Từ khóa SEO chỉ được chứa các ký tự a-z, 0-9, - và _!';
+$_['error_required'] = 'Vui lòng nhập %s!';

@@ -7,3 +7,7 @@ vendor/
 .env
 
 docker/*.zip
+
+/backups/
+.phpunit.cache/
+
